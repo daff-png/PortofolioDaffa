@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Daffa Taufiqurrahman — Full Stack Developer & Creative Coder. Portfolio website dengan desain ultra-premium.">
+  <meta name="author" content="Daffa Taufiqurrahman">
+  <title>Daffa Taufiqurrahman — Full Stack Developer & Creative Coder</title>
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet">
+
+
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+
+<body>
+
+
+  <div id="cursor" class="cursor" aria-hidden="true">
+    <div class="cursor__dot"></div>
+  </div>
+
+
+  <div id="loading-screen" class="loading-screen" role="status" aria-label="Memuat halaman">
+
+    <div class="loading-screen__curtain--top" aria-hidden="true"></div>
+    <div class="loading-screen__curtain--bottom" aria-hidden="true"></div>
+
+
+    <div class="loading-screen__logo">
+      <span class="loading-screen__initials">DT</span>
+    </div>
+
+
+    <div class="loading-screen__progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+      <div class="loading-screen__progress-bar"></div>
+    </div>
+
+
+    <div class="loading-screen__particles" aria-hidden="true"></div>
+  </div>
+
+
+  <header id="site-header" class="site-header" role="banner">
+    <nav class="nav" aria-label="Navigasi utama">
+      <a href="#hero" class="nav__logo" aria-label="Kembali ke atas">DT</a>
+      <ul class="nav__list" role="list">
+        <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+        <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
+        <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
+        <li class="nav__item"><a href="#certificates" class="nav__link">Certificates</a></li>
+        <li class="nav__item"><a href="#timeline" class="nav__link">Experience</a></li>
+        <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+      <button class="nav__hamburger" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="nav-overlay">
+        <span class="nav__hamburger-line"></span>
+        <span class="nav__hamburger-line"></span>
+        <span class="nav__hamburger-line"></span>
+      </button>
+    </nav>
+
+    <div id="nav-overlay" class="nav-overlay" aria-hidden="true">
+      <ul class="nav-overlay__list" role="list">
+        <li><a href="#about" class="nav-overlay__link">About</a></li>
+        <li><a href="#skills" class="nav-overlay__link">Skills</a></li>
+        <li><a href="#projects" class="nav-overlay__link">Projects</a></li>
+        <li><a href="#certificates" class="nav-overlay__link">Certificates</a></li>
+        <li><a href="#timeline" class="nav-overlay__link">Experience</a></li>
+        <li><a href="#contact" class="nav-overlay__link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+
+    <section id="hero" class="section section--hero" aria-label="Hero">
+      <canvas id="particles-canvas" class="particles-canvas" aria-hidden="true" data-parallax="0.1"></canvas>
+      <div class="hero__content">
+        <p class="hero__label" data-reveal data-delay="0">01 — Front-End Developer</p>
+        <h1 class="hero__name" aria-label="Daffa Taufiqurrahman">
+          <span class="hero__name-word" data-reveal data-delay="100">Daffa</span>
+          <span class="hero__name-word" data-reveal data-delay="200">Taufiqurrahman</span>
+        </h1>
+        <p class="hero__subtitle" data-reveal data-delay="300">
+          <span class="hero__typewriter" aria-live="polite"></span>
+        </p>
+        <div class="hero__cta" data-reveal data-delay="400">
+          <a href="#projects" class="btn btn--primary">Lihat Karya</a>
+          <a href="#contact" class="btn btn--ghost">Hubungi Saya</a>
+        </div>
+      </div>
+      <div class="hero__scroll-indicator" aria-hidden="true">
+        <span class="hero__scroll-text">SCROLL</span>
+        <span class="hero__scroll-arrow"></span>
+      </div>
+    </section>
+
+
+    <section id="about" class="section section--about" aria-labelledby="about-heading">
+      <div class="container">
+        <p class="section__label" data-reveal>02 — ABOUT</p>
+        <h2 id="about-heading" class="section__title" data-reveal data-delay="100">Tentang Saya</h2>
+        <div class="about__content" data-reveal data-delay="200">
+          <p class="about__bio">
+            Seorang Front-End Developer dengan hasrat untuk menciptakan pengalaman digital yang menarik dan inovatif.
+            Dengan latar belakang dalam ilmu komputer dan desain, saya menggabungkan keahlian teknis dengan kreativitas
+            untuk membangun aplikasi web yang tidak hanya fungsional tetapi juga estetis. Saya memiliki pengalaman dalam
+            berbagai teknologi seperti HTML, CSS, JavaScript, React, dan Node.js, serta alat desain seperti Figma. Saya
+            selalu bersemangat untuk belajar hal baru dan berkolaborasi dalam proyek yang menantang. Di luar dunia
+            coding, saya menikmati fotografi, musik, dan eksplorasi teknologi baru. Saya percaya bahwa teknologi
+            memiliki kekuatan untuk mengubah dunia, dan saya berkomitmen untuk menjadi bagian dari perubahan positif
+            tersebut melalui karya saya.
+          </p>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="skills" class="section section--skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <p class="section__label" data-reveal>03 — SKILLS</p>
+        <h2 id="skills-heading" class="section__title" data-reveal data-delay="100">Keahlian</h2>
+        <div class="skills__grid" role="list">
+
+          <article class="skill-card" role="listitem" data-reveal data-delay="100">
+            <h3 class="skill-card__name">HTML</h3>
+            <div class="skill-card__progress" role="progressbar" aria-valuenow="95" aria-valuemin="0"
+              aria-valuemax="100" aria-label="HTML 95%">
+              <div class="skill-card__progress-bar" data-level="95"></div>
+            </div>
+            <span class="skill-card__category">Frontend</span>
+          </article>
+          <article class="skill-card" role="listitem" data-reveal data-delay="200">
+            <h3 class="skill-card__name">CSS</h3>
+            <div class="skill-card__progress" role="progressbar" aria-valuenow="92" aria-valuemin="0"
+              aria-valuemax="100" aria-label="CSS 92%">
+              <div class="skill-card__progress-bar" data-level="92"></div>
+            </div>
+            <span class="skill-card__category">Frontend</span>
+          </article>
+          <article class="skill-card" role="listitem" data-reveal data-delay="300">
+            <h3 class="skill-card__name">JavaScript</h3>
+            <div class="skill-card__progress" role="progressbar" aria-valuenow="90" aria-valuemin="0"
+              aria-valuemax="100" aria-label="JavaScript 90%">
+              <div class="skill-card__progress-bar" data-level="90"></div>
+            </div>
+            <span class="skill-card__category">Frontend</span>
+          </article>
+          <article class="skill-card" role="listitem" data-reveal data-delay="400">
+            <h3 class="skill-card__name">React</h3>
+            <div class="skill-card__progress" role="progressbar" aria-valuenow="88" aria-valuemin="0"
+              aria-valuemax="100" aria-label="React 88%">
+              <div class="skill-card__progress-bar" data-level="88"></div>
+            </div>
+            <span class="skill-card__category">Frontend</span>
+          </article>
+          <article class="skill-card" role="listitem" data-reveal data-delay="500">
+            <h3 class="skill-card__name">Laravel</h3>
+            <div class="skill-card__progress" role="progressbar" aria-valuenow="82" aria-valuemin="0"
+              aria-valuemax="100" aria-label="Node.js 82%">
+              <div class="skill-card__progress-bar" data-level="82"></div>
+            </div>
+            <span class="skill-card__category">Backend</span>
+          </article>
+          <article class="skill-card" role="listitem" data-reveal data-delay="600">
+            <h3 class="skill-card__name">Python</h3>
+            <div class="skill-card__progress" role="progressbar" aria-valuenow="78" aria-valuemin="0"
+              aria-valuemax="100" aria-label="Python 78%">
+              <div class="skill-card__progress-bar" data-level="78"></div>
+            </div>
+            <span class="skill-card__category">Backend</span>
+          </article>
+          <article class="skill-card" role="listitem" data-reveal data-delay="700">
+            <h3 class="skill-card__name">Figma</h3>
+            <div class="skill-card__progress" role="progressbar" aria-valuenow="85" aria-valuemin="0"
+              aria-valuemax="100" aria-label="Figma 85%">
+              <div class="skill-card__progress-bar" data-level="85"></div>
+            </div>
+            <span class="skill-card__category">Tools</span>
+          </article>
+          <article class="skill-card" role="listitem" data-reveal data-delay="800">
+            <h3 class="skill-card__name">Git</h3>
+            <div class="skill-card__progress" role="progressbar" aria-valuenow="88" aria-valuemin="0"
+              aria-valuemax="100" aria-label="Git 88%">
+              <div class="skill-card__progress-bar" data-level="88"></div>
+            </div>
+            <span class="skill-card__category">Tools</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="projects" class="section section--projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <p class="section__label" data-reveal>04 — PROJECTS</p>
+        <h2 id="projects-heading" class="section__title" data-reveal data-delay="100">Karya Terpilih</h2>
+        <div class="projects__grid">
+
+          <article class="project-card" data-project-id="project-1" data-reveal data-delay="100">
+            <div class="project-card__image-wrapper">
+              <img src="assets/images/projects/Screenshot 2026-06-08 230531.png" alt="Example Project preview"
+                class="project-card__image" loading="lazy">
+              <div class="project-card__overlay" aria-hidden="true">
+                <h3 class="project-card__title">TIX-ID</h3>
+                <p class="project-card__description">Duplikasi TIXID Untuk Latihan</p>
+                <div class="project-card__links">
+                  <a href="https://github.com/daff-png/TIXID" class="project-card__link"
+                    aria-label="Lihat kode sumber Example Project di GitHub">GitHub</a>
+                </div>
+              </div>
+            </div>
+            <footer class="project-card__footer">
+              <ul class="project-card__tags" role="list" aria-label="Teknologi yang digunakan">
+                <li class="project-card__tag">Laravel</li>
+                <li class="project-card__tag">Tailwind CSS</li>
+                <li class="project-card__tag">MySQL</li>
+              </ul>
+            </footer>
+          </article>
+
+          <article class="project-card" data-project-id="project-2" data-reveal data-delay="200">
+            <div class="project-card__image-wrapper">
+              <img src="assets/images/projects/image.png" alt="Plant Inventory" class="project-card__image"
+                loading="lazy">
+              <div class="project-card__overlay" aria-hidden="true">
+                <h3 class="project-card__title">Plant Inventory</h3>
+                <p class="project-card__description">Aplikasi untuk mengelola inventaris tanaman.</p>
+                <div class="project-card__links">
+                  <a href="https://github.com/daff-png/plant-inventory" class="project-card__link"
+                    aria-label="Lihat kode sumber Plant Inventory di GitHub">GitHub</a>
+                </div>
+              </div>
+            </div>
+            <footer class="project-card__footer">
+              <ul class="project-card__tags" role="list" aria-label="Teknologi yang digunakan">
+                <li class="project-card__tag">Laravel</li>
+                <li class="project-card__tag">Tailwind CSS</li>
+                <li class="project-card__tag">MySQL</li>
+              </ul>
+            </footer>
+          </article>
+
+          <article class="project-card" data-project-id="project-3" data-reveal data-delay="300">
+            <div class="project-card__image-wrapper">
+              <img src="assets/images/projects/Screenshot 2026-06-08 223419.png" alt="Terraquake App"
+                class="project-card__image" loading="lazy">
+              <div class="project-card__overlay" aria-hidden="true">
+                <h3 class="project-card__title">Terraquake App</h3>
+                <p class="project-card__description">Aplikasi untuk memantau gempa bumi.</p>
+                <div class="project-card__links">
+                  <a href="https://github.com/daff-png/terraquake-app" class="project-card__link"
+                    aria-label="Lihat kode sumber Terraquake App di GitHub">GitHub</a>
+                </div>
+              </div>
+            </div>
+            <footer class="project-card__footer">
+              <ul class="project-card__tags" role="list" aria-label="Teknologi yang digunakan">
+                <li class="project-card__tag">React.js</li>
+                <li class="project-card__tag">Tailwind CSS</li>
+                <li class="project-card__tag">JavaScript</li>
+              </ul>
+            </footer>
+          </article>
+
+        </div>
+      </div>
+
+      <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"
+        aria-hidden="true">
+        <div class="modal__backdrop"></div>
+        <div class="modal__content">
+          <button class="modal__close" aria-label="Tutup modal">&#x2715;</button>
+          <div id="modal-body" class="modal__body"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certificates" class="section section--projects" aria-labelledby="certificates-heading">
+      <div class="container">
+        <p class="section__label" data-reveal>05 — Certificates</p>
+        <h2 id="certificates-heading" class="section__title" data-reveal data-delay="100">Certificates</h2>
+        <div class="projects__grid">
+
+          <article class="project-card" data-project-id="project-1" data-reveal data-delay="100">
+            <div class="project-card__image-wrapper">
+              <img src="assets/images/projects/web.png" alt="WEB" class="project-card__image"
+                loading="lazy">
+              <div class="project-card__overlay" aria-hidden="true">
+                <h3 class="project-card__title">Dicoding</h3>
+                <p class="project-card__description">Belajar Dasar Pemrograman Web</p>
+                <div class="project-card__links">
+                  <a href="https://www.dicoding.com/certificates/81P243EQOZOY" class="project-card__link"
+                    aria-label="Certificate">Link Certificate</a>
+                </div>
+              </div>
+            </div>
+            <footer class="project-card__footer">
+              <ul class="project-card__tags" role="list" aria-label="Teknologi yang digunakan">
+                <li class="project-card__tag">Dicoding</li>
+              </ul>
+            </footer>
+          </article>
+
+          <article class="project-card" data-project-id="project-2" data-reveal data-delay="200">
+            <div class="project-card__image-wrapper">
+              <img src="assets/images/projects/js.png" alt="JS" class="project-card__image" loading="lazy">
+              <div class="project-card__overlay" aria-hidden="true">
+                <h3 class="project-card__title">Dicoding</h3>
+                <p class="project-card__description">Belajar Dasar Pemrograman Javascript</p>
+                <div class="project-card__links">
+                  <a href="https://www.dicoding.com/certificates/QLZ938M79Z5D" class="project-card__link"
+                    aria-label="Certificate">Link Certificate</a>
+                </div>
+              </div>
+            </div>
+            <footer class="project-card__footer">
+              <ul class="project-card__tags" role="list" aria-label="Teknologi yang digunakan">
+                <li class="project-card__tag">Dicoding</li>
+              </ul>
+            </footer>
+          </article>
+
+          <article class="project-card" data-project-id="project-3" data-reveal data-delay="300">
+            <div class="project-card__image-wrapper">
+              <img src="assets/images/projects/ai.png" alt="AI"
+                class="project-card__image" loading="lazy">
+              <div class="project-card__overlay" aria-hidden="true">
+                <h3 class="project-card__title">Dicoding</h3>
+                <p class="project-card__description">Belajar Dasar AI.</p>
+                <div class="project-card__links">
+                  <a href="https://www.dicoding.com/certificates/53XEDL6YRPRN" class="project-card__link"
+                    aria-label="Certificate">Link Certificate</a>
+                </div>
+              </div>
+            </div>
+            <footer class="project-card__footer">
+              <ul class="project-card__tags" role="list" aria-label="Teknologi yang digunakan">
+                <li class="project-card__tag">Dicoding</li>
+              </ul>
+            </footer>
+          </article>
+
+        </div>
+      </div>
+
+      <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"
+        aria-hidden="true">
+        <div class="modal__backdrop"></div>
+        <div class="modal__content">
+          <button class="modal__close" aria-label="Tutup modal">&#x2715;</button>
+          <div id="modal-body" class="modal__body"></div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="timeline" class="section section--timeline" aria-labelledby="timeline-heading">
+      <div class="container">
+        <p class="section__label" data-reveal>05 — EXPERIENCE</p>
+        <h2 id="timeline-heading" class="section__title" data-reveal data-delay="100">Perjalanan</h2>
+        <div class="timeline" role="list">
+          <div class="timeline__line" aria-hidden="true"></div>
+
+          <article class="timeline__item timeline__item--left" role="listitem" data-reveal data-delay="100">
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <time class="timeline__date" datetime="2027">Future</time>
+              <h3 class="timeline__role">Mercu Buana University</h3>
+              <p class="timeline__company">Computer Bachelor Degree</p>
+            </div>
+          </article>
+
+          <article class="timeline__item timeline__item--right" role="listitem" data-reveal data-delay="200">
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <time class="timeline__date" datetime="2024">2024 — Present</time>
+              <h3 class="timeline__role">Pengembangan Perangkat Lunak dan Gim</h3>
+              <p class="timeline__company">SMK Wikrama Bogor</p>
+            </div>
+          </article>
+
+          <article class="timeline__item timeline__item--left" role="listitem" data-reveal data-delay="300">
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="timeline__card">
+              <time class="timeline__date" datetime="2020">2021 — 2024</time>
+              <h3 class="timeline__role">Junior High School</h3>
+              <p class="timeline__company">SMPN 2 Cicurug</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <section id="contact" class="section section--contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <p class="section__label" data-reveal>06 — CONTACT</p>
+        <h2 id="contact-heading" class="section__title" data-reveal data-delay="100">Mari Berkolaborasi</h2>
+        <div class="contact__wrapper">
+          <form id="contact-form" class="contact-form" action="mailto:daffa@example.com" method="post"
+            enctype="text/plain" novalidate data-reveal data-delay="200"
+            data-emailjs-service="service_t8tqu9q" data-emailjs-template="template_h3gnhdc" data-emailjs-user="bZLcqciU_vrNwrgcg">
+            <div class="form-field">
+              <input type="text" id="field-name" name="name" class="form-field__input" placeholder=" " required
+                autocomplete="name" aria-required="true">
+              <label for="field-name" class="form-field__label">Nama</label>
+              <span class="form-field__error" role="alert" aria-live="polite"></span>
+            </div>
+            <div class="form-field">
+              <input type="email" id="field-email" name="email" class="form-field__input" placeholder=" " required
+                autocomplete="email" aria-required="true">
+              <label for="field-email" class="form-field__label">Email</label>
+              <span class="form-field__error" role="alert" aria-live="polite"></span>
+            </div>
+            <div class="form-field">
+              <textarea id="field-message" name="message" class="form-field__input form-field__input--textarea"
+                placeholder=" " required rows="5" aria-required="true"></textarea>
+              <label for="field-message" class="form-field__label">Pesan</label>
+              <span class="form-field__error" role="alert" aria-live="polite"></span>
+            </div>
+            <button type="submit" class="btn btn--primary contact-form__submit">
+              <span class="btn__text">Kirim Pesan</span>
+              <span class="btn__success" aria-hidden="true">&#x2713;</span>
+            </button>
+          </form>
+          <div id="contact-success-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="contact-success-title" aria-hidden="true">
+            <div class="modal__backdrop"></div>
+            <div class="modal__content">
+              <button class="modal__close" aria-label="Tutup notifikasi">&#x2715;</button>
+              <h3 id="contact-success-title" class="modal__title">Pesan berhasil dikirim</h3>
+              <p class="modal__text">Terima kasih, pesanmu telah terkirim. Saya akan segera menghubungi kembali.</p>
+            </div>
+          </div>
+          <aside class="contact__social" data-reveal data-delay="300" aria-label="Sosial media">
+            <ul class="social-links" role="list">
+              <li class="social-links__item">
+                <a href="https://github.com/daff-png" class="social-links__link" target="_blank"
+                  rel="noopener noreferrer" aria-label="GitHub Daffa Taufiqurrahman">
+                  <svg class="social-links__icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12" />
+                  </svg>
+                  GitHub
+                </a>
+              </li>
+              <li class="social-links__item">
+                <a href="https://www.linkedin.com/in/daffa-taufiqurrahman-05a3b9332/" class="social-links__link" target="_blank"
+                  rel="noopener noreferrer" aria-label="LinkedIn Daffa Taufiqurrahman">
+                  <svg class="social-links__icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                  </svg>
+                  LinkedIn
+                </a>
+              </li>
+              <li class="social-links__item">
+                <a href="https://instagram.com/dfatq_" class="social-links__link" target="_blank"
+                  rel="noopener noreferrer" aria-label="Instagram Daffa Taufiqurrahman">
+                  <svg class="social-links__icon" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                  </svg>
+                  Instagram
+                </a>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <p class="site-footer__copy">&copy; <span id="footer-year"></span> Daffa Taufiqurrahman. All rights reserved.</p>
+    </div>
+  </footer>
+
+
+  <script src="assets/js/loader.js"></script>
+  <script src="assets/js/cursor.js"></script>
+  <script src="assets/js/particles.js"></script>
+  <script src="assets/js/hero.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/navigation.js"></script>
+  <script src="assets/js/skills.js"></script>
+  <script src="assets/js/projects.js"></script>
+  <script src="assets/js/timeline.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script src="assets/js/contact.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    // Set current year in footer
+    document.getElementById('footer-year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+
+</html>
